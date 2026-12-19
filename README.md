@@ -1,2 +1,2 @@
-﻿# formulario_gobierno
-Este es un formulario de gobierno hecho con html, css y js
+﻿# Creacion de Elementos DOM
+Este es un formulario que se basa en los elementos DOM para funcionar
